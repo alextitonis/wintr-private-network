@@ -39,7 +39,7 @@ export default function PrivateNetworkPage() {
       ["BSC testnet eth_getBalance", (f) => f(RPC, rpc("eth_getBalance", [FACTORY, "latest"])).then((r) => r.json())],
       ["BSC testnet eth_getCode (the factory)", (f) => f(RPC, rpc("eth_getCode", [FACTORY, "latest"])).then((r) => r.json())],
       // Wintr's own server, on the live site only: a Nym exit can't reach this computer, and another site's page can't read it directly
-      ...(location.protocol === "https:" ? [["Wintr API token list", (f: typeof fetch) => f(`${location.origin}/api/tokens?chainId=97`).then((r) => r.text())] as [string, (f: typeof fetch) => Promise<unknown>]] : []),
+      ...(location.protocol === "https:" ? [["Wintr API token list", (f: typeof fetch) => f(`${location.origin}/api/tokens?chainId=97`, { cache: "no-store" }).then((r) => r.text())] as [string, (f: typeof fetch) => Promise<unknown>]] : []),
     ];
     out.latency = [];
     for (const [flow, go] of flows) {

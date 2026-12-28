@@ -125,16 +125,31 @@ By then the page had sent 105 RPC requests through the mixnet, with a median of 
 An earlier run, with other checks sharing the connection, was several times slower.
 
 **One gap in this run:** the site was served from the test computer, which a Nym exit can't reach. So the page's 31 requests to
-its own server, for pages and for Wintr's API, went there directly. On the published site the API calls go through the mixnet. The
-SDK's run above covers that server through the mixnet.
+its own server, for pages and for Wintr's API, went there directly. The next section covers that server
+through the mixnet, and so does the SDK's run above.
 
 The test coins for the wallet and the vault were sent to them from outside the app.
+
+### On the published site
+
+The page is open at [wintrvault.com/private](https://www.wintrvault.com/private), so anyone can turn it on and run the checks. Our
+run there, also on December 28:
+
+| Check | Result |
+|---|---|
+| Join the mixnet | 8 s |
+| IP a server saw | 185.100.86.124, a Nym exit, instead of ours |
+| Direct request made on purpose | refused |
+| BNB Chain testnet requests, median of 5 | 0.7 to 0.9 s, against 0.1 s direct |
+| Wintr's own API through the mixnet, median of 5 | 0.8 s |
+
+The rest of the site is behind a password until launch.
 
 ## What we don't claim
 
 - This is network privacy. Addresses, amounts and transactions on chain stay public.
 - The mixnet hides your IP. If you sign in or give an email for alerts, that still identifies you.
-- This version of the app isn't on the published site yet.
+- The vault run in the app was made on a local copy of the site, not the published one.
 
 ## Run it yourself
 

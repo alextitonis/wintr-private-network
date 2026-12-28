@@ -97,7 +97,7 @@ The app and the agent's trading engine live in Wintr's private repository. The f
 
 ## Status
 
-Wintr runs on test networks. The contracts have been independently reviewed; a full audit comes before mainnet. Please don't
+Wintr runs on test networks. You can try the private network at [wintrvault.com/private](https://www.wintrvault.com/private); the rest of the site opens at launch. The contracts have been independently reviewed; a full audit comes before mainnet. Please don't
 use it with real money yet.
 
 MIT licence. Made by Artificial Leap. X: [@wintrvault](https://x.com/wintrvault)

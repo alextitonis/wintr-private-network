@@ -1,0 +1,94 @@
+{
+ "at": "2026-12-28",
+ "network": "BNB Smart Chain testnet (97)",
+ "vault": "0x20349AFdC6DBdC0B3Cd6C0D1A28f67737b67f6cD",
+ "wallet": "0xe55d77a4Bc1450512cd0dC0a7935905e524b154b",
+ "secondsFromStart": [
+  [
+   "off",
+   3.3
+  ],
+  [
+   "turned_on",
+   6.5
+  ],
+  [
+   "connected",
+   12.33
+  ],
+  [
+   "wallet",
+   16.66
+  ],
+  [
+   "home",
+   23.8
+  ],
+  [
+   "can_create",
+   27.2
+  ],
+  [
+   "phrase",
+   28.78
+  ],
+  [
+   "ready",
+   34.41
+  ],
+  [
+   "creating",
+   36.96
+  ],
+  [
+   "vault",
+   49.43
+  ],
+  [
+   "funded",
+   67.97
+  ],
+  [
+   "form",
+   72.04
+  ],
+  [
+   "send",
+   85.35
+  ],
+  [
+   "sign",
+   93.81
+  ],
+  [
+   "signed",
+   96.16
+  ],
+  [
+   "sent",
+   102.14
+  ],
+  [
+   "balance",
+   110.71
+  ],
+  [
+   "log",
+   116.29
+  ],
+  [
+   "checking",
+   120.38
+  ],
+  [
+   "checked",
+   139.21
+  ],
+  [
+   "end",
+   146.75
+  ]
+ ],
+ "connectionsBeforeChecks": "h Wintr can't route.\nSwitch\n\nOn for this browser. Changing it reloads the page.\n\nMixnet: connected\nTurn off\nChecks\n\nThe IP an echo service sees with and without the mixnet, the bypass guard, and latency for three real flows.\n\nRun checks\nEvery connection this page made\nTHROUGH THE MIXNET\nbsc-testnet.publicnode.com\t105×\tmedian 674 ms\nCLEARNET EXCEPTIONS\nlocalhost:3055\t31×\tthe site's own pages and scripts (the browser loads the site itself before any code runs)\nBLOCKED BY THE BYPASS GUARD\n\nNone.",
+ "checks": "h Wintr can't route.\nSwitch\n\nOn for this browser. Changing it reloads the page.\n\nMixnet: connected\nTurn off\nChecks\n\nThe IP an echo service sees with and without the mixnet, the bypass guard, and latency for three real flows.\n\nRun checks\nChecks done.\nWithout the mixnet\t94.x.x.x\nThrough the mixnet\t31.14.238.220 (Nym exit)\nDifferent\tyes\n\nBypass guard (a deliberate direct request to the RPC): refused\n\n5 runs, ms\tWithout\tMixnet\nBSC testnet eth_blockNumber\t90 / 251\t571 / 2091\nBSC testnet eth_getBalance\t88 / 96\t589 / 687\nBSC testnet eth_getCode (the factory)\t90 / 94\t933 / 1276\n\nmedian / p90\n\nEvery connection this page made\nTHROUGH THE MIXNET\nbsc-testnet.publicnode.com\t105×\tmedian 674 ms\nCLEARNET EXCEPTIONS\nlocalhost:3055\t31×\tthe site's own pages and scripts (the browser loads the site itself before any code runs)\nBLOCKED BY THE BYPASS GUARD\nbsc-testnet.publicnode.com\t1×\tbypass guard: this request type can't go through the mixnet"
+}

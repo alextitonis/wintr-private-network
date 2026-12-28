@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-28T11:44:55.863Z",
+  "network": "BNB Smart Chain testnet (97)",
+  "rpc": "https://bsc-testnet.publicnode.com",
+  "runs": 20,
+  "tunnelSetupMs": 3109,
+  "echo": {
+    "clearnet": "94.x.x.x",
+    "mixnet": "37.221.208.97",
+    "mixnetSecondEcho": "37.221.208.97",
+    "differ": true,
+    "note": "clearnet IP masked in the report; the mixnet IP is the Nym exit gateway's"
+  },
+  "latency": {
+    "eth_blockNumber": {
+      "clearnet": {
+        "n": 20,
+        "median": 84,
+        "p90": 152,
+        "min": 76,
+        "max": 178
+      },
+      "mixnet": {
+        "n": 20,
+        "median": 551,
+        "p90": 2290,
+        "min": 306,
+        "max": 8384
+      },
+      "errors": {
+        "clearnet": 0,
+        "mixnet": 0
+      }
+    },
+    "eth_getBalance + eth_getCode": {
+      "clearnet": {
+        "n": 20,
+        "median": 93,
+        "p90": 115,
+        "min": 84,
+        "max": 155
+      },
+      "mixnet": {
+        "n": 20,
+        "median": 2109,
+        "p90": 2952,
+        "min": 1516,
+        "max": 3229
+      },
+      "errors": {
+        "clearnet": 0,
+        "mixnet": 0
+      }
+    },
+    "Wintr API: token list (BSC testnet)": {
+      "clearnet": {
+        "n": 20,
+        "median": 110,
+        "p90": 348,
+        "min": 55,
+        "max": 621
+      },
+      "mixnet": {
+        "n": 20,
+        "median": 654,
+        "p90": 3359,
+        "min": 377,
+        "max": 4245
+      },
+      "errors": {
+        "clearnet": 0,
+        "mixnet": 0
+      }
+    }
+  },
+  "bypass": {
+    "deliberateDirectRequest": "eth_chainId to the routed RPC with plain fetch()",
+    "detected": true,
+    "detectedAs": [
+      "fetch"
+    ],
+    "refusedWhenFailClosed": true
+  },
+  "endToEnd": {
+    "steps": [
+      {
+        "name": "fund a new owner wallet (send tBNB)",
+        "ms": 3577,
+        "tx": "0xe441df5ca2cdda066d8dfc3026ceacaa690eab3182decec09e8cb26ea5356395"
+      },
+      {
+        "name": "create a vault (delay 0)",
+        "ms": 6313,
+        "vault": "0xc045348690c93a4a44a400b6cd99B1Ad13F97944",
+        "tx": "0xad50ab393bce7709b043d440534ff606c018938e8d747ec7b9044c49b78aeea6"
+      },
+      {
+        "name": "fund the vault",
+        "ms": 3411,
+        "tx": "0x567221d55db6dc2766db4f4fa8e58e18d452cb7674d4c048613693bc2af60508"
+      },
+      {
+        "name": "two-key send from the vault (sign with a one-time key, submit, receipt)",
+        "ms": 19803,
+        "tx": "0x1a11a493f04ad914dc39ccdd0238519110f3b26adefd69997f437f48bd40b75b",
+        "status": "done"
+      },
+      {
+        "name": "read the vault state",
+        "ms": 10206,
+        "index": "1",
+        "balance": "0.0005"
+      },
+      {
+        "name": "the second key alone freezes the vault",
+        "ms": 18881,
+        "tx": "0x83ae7e9c9a36e7707aa3ecf2cc0d9ce854de4498d2dcab990d5b7ba6b98d2dfe"
+      }
+    ],
+    "ok": true
+  },
+  "routedHosts": [
+    "api.ipify.org",
+    "ifconfig.co",
+    "bsc-testnet.publicnode.com",
+    "www.wintrvault.com"
+  ],
+  "leaks": [
+    {
+      "at": 1798458403194,
+      "kind": "fetch",
+      "host": "bsc-testnet.publicnode.com",
+      "what": "POST https://bsc-testnet.publicnode.com/",
+      "expected": true
+    },
+    {
+      "at": 1798458403701,
+      "kind": "blocked",
+      "host": "bsc-testnet.publicnode.com",
+      "what": "fetch https://bsc-testnet.publicnode.com",
+      "expected": true
+    }
+  ]
+}

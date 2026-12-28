@@ -1,0 +1,72 @@
+{
+  "name": "wintr-vault",
+  "version": "0.16.0",
+  "description": "Wintr vaults for AI agents: two-key smart wallets with a delay, an everyday limit, trusted apps and post-quantum one-time keys (ERC-8553)",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "wintr-vault": "cli.js",
+    "keep-vault": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "wots.js",
+    "abi.js",
+    "cli.js",
+    "README.md",
+    "SKILL.md",
+    "CONTRACTS.md",
+    "SECURITY.md",
+    "giga.js",
+    "relay.js",
+    "plans.js",
+    "files.js",
+    "mixnet.js",
+    "nym-report.js"
+  ],
+  "scripts": {
+    "test": "node test.js",
+    "test:lock": "node test-lock.js",
+    "test:rollback": "node test-rollback.js",
+    "nym:report": "node nym-report.js"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.1",
+    "@noble/hashes": "^2.5.1",
+    "@noble/post-quantum": "^0.8.0",
+    "viem": "^2.58.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "homepage": "https://www.wintrvault.com",
+  "keywords": [
+    "agent-wallet",
+    "ai-agents",
+    "base",
+    "erc-8553",
+    "ethereum",
+    "post-quantum",
+    "smart-account",
+    "vault",
+    "viem",
+    "wallet",
+    "winternitz",
+    "wintr"
+  ],
+  "peerDependencies": {
+    "@nymproject/mix-fetch": "^3.1.2"
+  },
+  "peerDependenciesMeta": {
+    "@nymproject/mix-fetch": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@ardrive/turbo-sdk": "^2.2.0",
+    "@nymproject/mix-fetch": "^3.1.2"
+  }
+}

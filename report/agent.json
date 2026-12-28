@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-28T11:44:30.898Z",
+  "exitIp": "185.100.86.113",
+  "flows": [
+    {
+      "name": "chain RPC: BSC testnet block number",
+      "host": "bsc-testnet.publicnode.com",
+      "ok": true,
+      "ms": 7327,
+      "got": "151104099"
+    },
+    {
+      "name": "market data: a BNB Chain token's pools",
+      "host": "api.dexscreener.com",
+      "ok": true,
+      "ms": 7516,
+      "got": "1 pools"
+    },
+    {
+      "name": "market data: BNB Chain's top pools",
+      "host": "api.geckoterminal.com",
+      "ok": true,
+      "ms": 9049,
+      "got": "20 pools"
+    },
+    {
+      "name": "scam check of a BNB Chain token",
+      "host": "www.wintrvault.com",
+      "ok": true,
+      "ms": 10393,
+      "got": "ok"
+    },
+    {
+      "name": "followed wallets: BNB Chain RPC",
+      "host": "bsc-rpc.publicnode.com",
+      "ok": true,
+      "ms": 8302,
+      "got": "141978069"
+    },
+    {
+      "name": "perps prices",
+      "host": "api.hyperliquid.xyz",
+      "ok": true,
+      "ms": 10644,
+      "got": "1548 coins"
+    },
+    {
+      "name": "stock token list",
+      "host": "api.robinhood.com",
+      "ok": true,
+      "ms": 15483,
+      "got": "192314 characters"
+    },
+    {
+      "name": "lending rates (clearnet exception)",
+      "host": "yields.llama.fi",
+      "ok": true,
+      "ms": 1106,
+      "got": "{'apy': 2.60852, 'where': 'Venus', 'coin': 'USDT', 'tvl': 46669978.0}"
+    }
+  ],
+  "clearnet": {
+    "yields.llama.fi": "one public file of 3 MB (lending rates), the same for everyone: too big for the mixnet, and it names no wallet"
+  },
+  "nodeGuard": {
+    "refused": true,
+    "expected": 1
+  },
+  "pythonGuard": {
+    "refused": true,
+    "logged": [
+      "api.dexscreener.com"
+    ],
+    "otherLeaks": [],
+    "clearnet": {
+      "yields.llama.fi": "one public file of 3 MB (lending rates), the same for everyone: too big for the mixnet, and it names no wallet"
+    }
+  },
+  "unexpectedLeaks": []
+}
